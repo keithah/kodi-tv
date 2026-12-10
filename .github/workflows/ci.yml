@@ -9,7 +9,7 @@ on:
 jobs:
   check:
     name: Check
-    runs-on: ubicloud-standard-2
+    runs-on: ubuntu-latest
     steps:
       - name: Check out Git repository
         uses: actions/checkout@v6

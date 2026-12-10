@@ -12,7 +12,7 @@ defaults:
 jobs:
   add-on-update:
     name: Update Add-ons
-    runs-on: ubicloud-standard-2
+    runs-on: ubuntu-latest
 
     steps:
       - name: Checkout code
